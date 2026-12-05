@@ -1,0 +1,603 @@
+[
+  {
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "ticker": "will-satoshi-move-any-bitcoin-in-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Will Satoshi move any Bitcoin by...?",
+    "prices": "Yes: 26.2% | No: 73.9%",
+    "volume": 10484806,
+    "liquidity": 134443,
+    "endDate": "2027-01-01",
+    "dayChange": "21.25%",
+    "vol24h": 3272897,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+    "question": "No change",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 1.8% | No: 98.2%",
+    "volume": 27758279,
+    "liquidity": 974704,
+    "endDate": "2026-12-09",
+    "dayChange": "0.40%",
+    "vol24h": 3068457,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+    "question": "25 bps increase",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 96.5% | No: 3.5%",
+    "volume": 22446316,
+    "liquidity": 872294,
+    "endDate": "2026-12-09",
+    "dayChange": "3.20%",
+    "vol24h": 2471181,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+    "question": "25 bps decrease",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 0.2% | No: 99.8%",
+    "volume": 22053563,
+    "liquidity": 260897,
+    "endDate": "2026-12-09",
+    "dayChange": "0.05%",
+    "vol24h": 1842351,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+    "question": "50+ bps increase",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 1.3% | No: 98.8%",
+    "volume": 19938573,
+    "liquidity": 1422710,
+    "endDate": "2026-12-09",
+    "dayChange": "-3.90%",
+    "vol24h": 1772747,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+    "question": "50+ bps decrease",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 14962440,
+    "liquidity": 390207,
+    "endDate": "2026-12-09",
+    "dayChange": "0.00%",
+    "vol24h": 1064218,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+    "question": "↓ 35,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 45.1% | No: 54.9%",
+    "volume": 5363897,
+    "liquidity": 100755,
+    "endDate": "2027-01-01",
+    "dayChange": "32.30%",
+    "vol24h": 658528,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+    "question": "↓ 40,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 76.8% | No: 23.3%",
+    "volume": 5057164,
+    "liquidity": 264255,
+    "endDate": "2027-01-01",
+    "dayChange": "54.45%",
+    "vol24h": 509267,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "another-fed-rate-hike-in-2026",
+    "ticker": "another-fed-rate-hike-in-2026",
+    "question": "Another Fed rate hike in 2026?",
+    "eventTitle": "Another Fed rate hike in 2026?",
+    "prices": "Yes: 98.2% | No: 1.8%",
+    "volume": 3521015,
+    "liquidity": 368245,
+    "endDate": "2026-12-10",
+    "dayChange": "-0.30%",
+    "vol24h": 452779,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+    "ticker": "us-x-iran-effective-ceasefire-by-november-22-20261108",
+    "question": "November 22",
+    "eventTitle": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 1778763,
+    "liquidity": 425634,
+    "endDate": "2026-11-22",
+    "dayChange": "-12.30%",
+    "vol24h": 394800,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+    "question": "↓ 30,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 24.9% | No: 75.1%",
+    "volume": 1829297,
+    "liquidity": 105319,
+    "endDate": "2027-01-01",
+    "dayChange": "18.05%",
+    "vol24h": 353289,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 17.0% | No: 83.0%",
+    "volume": 2244511,
+    "liquidity": 187436,
+    "endDate": "2027-01-01",
+    "dayChange": "7.40%",
+    "vol24h": 336503,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
+    "ticker": "will-bitcoin-dip-to-40k-november-30-december-6-2026",
+    "question": "↓ 40,000",
+    "eventTitle": "What price will Bitcoin hit November 30-December 6?",
+    "prices": "Yes: 55.3% | No: 44.7%",
+    "volume": 313272,
+    "liquidity": 41607,
+    "endDate": "2026-12-07",
+    "dayChange": "0.00%",
+    "vol24h": 313517,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-david-lisnard-win-the-2027-french-presidential-election",
+    "question": "David Lisnard",
+    "eventTitle": "Next French Presidential Election",
+    "prices": "Yes: 31.4% | No: 68.5%",
+    "volume": 10397120,
+    "liquidity": 371966,
+    "endDate": "2027-04-19",
+    "dayChange": "4.90%",
+    "vol24h": 263240,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+    "question": "↑ 90,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 1.7% | No: 98.4%",
+    "volume": 4607231,
+    "liquidity": 151275,
+    "endDate": "2027-01-01",
+    "dayChange": "0.05%",
+    "vol24h": 253307,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
+    "question": "↓ 25,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 14.0% | No: 86.1%",
+    "volume": 2151596,
+    "liquidity": 77046,
+    "endDate": "2027-01-01",
+    "dayChange": "10.10%",
+    "vol24h": 233986,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "putin-out-before-2027",
+    "ticker": "putin-out-before-2027-346",
+    "question": "December 31, 2026",
+    "eventTitle": "Putin out as President of Russia by...?",
+    "prices": "Yes: 1.1% | No: 98.9%",
+    "volume": 29435214,
+    "liquidity": 225295,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 230537,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "russia-military-action-against-eu-country-byptptpt",
+    "ticker": "russia-military-action-against-eu-country-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Russia military action against EU country by...?",
+    "prices": "Yes: 37.7% | No: 62.3%",
+    "volume": 874829,
+    "liquidity": 47098,
+    "endDate": "2027-01-01",
+    "dayChange": "14.75%",
+    "vol24h": 211002,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "bitcoin-above-on-december-5-2026",
+    "ticker": "bitcoin-above-50k-on-december-5-2026",
+    "question": "50,000",
+    "eventTitle": "Bitcoin above ___ on December 5?",
+    "prices": "Yes: 0.7% | No: 99.3%",
+    "volume": 323648,
+    "liquidity": 58242,
+    "endDate": "2026-12-05",
+    "dayChange": "-74.10%",
+    "vol24h": 197496,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-iran-before-2027",
+    "ticker": "will-the-us-invade-iran-before-2027",
+    "question": "Will the U.S. invade Iran before 2027?",
+    "eventTitle": "Will the U.S. invade Iran before 2027?",
+    "prices": "Yes: 4.2% | No: 95.9%",
+    "volume": 82722521,
+    "liquidity": 182879,
+    "endDate": "2027-01-01",
+    "dayChange": "1.10%",
+    "vol24h": 187216,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159-857",
+    "question": "↓ 20,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 9.9% | No: 90.1%",
+    "volume": 1037612,
+    "liquidity": 81199,
+    "endDate": "2027-01-01",
+    "dayChange": "7.40%",
+    "vol24h": 183009,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-christine-lagarde-win-the-2027-french-presidential-election",
+    "question": "Christine Lagarde",
+    "eventTitle": "Next French Presidential Election",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 4511514,
+    "liquidity": 295144,
+    "endDate": "2027-04-19",
+    "dayChange": "-0.25%",
+    "vol24h": 177063,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+    "ticker": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
+    "question": "December 31",
+    "eventTitle": "Will the US confirm that aliens exist by...?",
+    "prices": "Yes: 1.1% | No: 98.9%",
+    "volume": 48538346,
+    "liquidity": 1503961,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.30%",
+    "vol24h": 168955,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "ethereum-above-on-december-5-2026",
+    "ticker": "ethereum-above-1400-on-december-5-2026",
+    "question": "1,400",
+    "eventTitle": "Ethereum above ___ on December 5?",
+    "prices": "Yes: 30.8% | No: 69.3%",
+    "volume": 167528,
+    "liquidity": 29736,
+    "endDate": "2026-12-05",
+    "dayChange": "-64.95%",
+    "vol24h": 149267,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-15000-by-december-31-2026-416-954-417-853-885-363-335-458-585-275-615-269-479-379-516-218-918-374-598-429-212",
+    "question": "↓ 15,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 6.3% | No: 93.7%",
+    "volume": 5385288,
+    "liquidity": 86096,
+    "endDate": "2027-01-01",
+    "dayChange": "5.20%",
+    "vol24h": 126943,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "ticker": "israel-x-iran-ceasefire-continues-through-december-6",
+    "question": "December 6",
+    "eventTitle": "Israel x Iran ceasefire continues through...?",
+    "prices": "Yes: 99.0% | No: 1.1%",
+    "volume": 306548,
+    "liquidity": 42347,
+    "endDate": "2026-12-07",
+    "dayChange": "1.35%",
+    "vol24h": 125092,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-ethereum-hit-before-2027",
+    "ticker": "will-ethereum-dip-to-1250-by-december-31-2026-from-june-8",
+    "question": "↓ 1,250",
+    "eventTitle": "What price will Ethereum hit in 2026?",
+    "prices": "Yes: 80.5% | No: 19.5%",
+    "volume": 1447012,
+    "liquidity": 77522,
+    "endDate": "2027-01-01",
+    "dayChange": "46.00%",
+    "vol24h": 121246,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-raphael-warnock-win-the-2028-democratic-presidential-nomination-914",
+    "question": "Raphael Warnock",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 3.5% | No: 96.5%",
+    "volume": 35157490,
+    "liquidity": 226496,
+    "endDate": "2028-11-08",
+    "dayChange": "0.40%",
+    "vol24h": 120004,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+    "ticker": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+    "question": "Benjamin Netanyahu",
+    "eventTitle": "Prime Minister of Israel after the next election?",
+    "prices": "Yes: 10.3% | No: 89.7%",
+    "volume": 38628665,
+    "liquidity": 234247,
+    "endDate": "2026-10-28",
+    "dayChange": "0.40%",
+    "vol24h": 111048,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
+    "question": "↓ 5,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 2.0% | No: 98.0%",
+    "volume": 1086890,
+    "liquidity": 106052,
+    "endDate": "2027-01-01",
+    "dayChange": "1.20%",
+    "vol24h": 109151,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "question": "March 31, 2027",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 37.5% | No: 62.5%",
+    "volume": 868470,
+    "liquidity": 53549,
+    "endDate": "2027-04-01",
+    "dayChange": "10.00%",
+    "vol24h": 95328,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+    "question": "December 31, 2027",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 51.0% | No: 49.0%",
+    "volume": 673682,
+    "liquidity": 51509,
+    "endDate": "2028-01-01",
+    "dayChange": "10.50%",
+    "vol24h": 91139,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "how-many-fed-rate-cuts-in-2026",
+    "ticker": "will-3-fed-rate-cuts-happen-in-2026",
+    "question": "3 (75 bps)",
+    "eventTitle": "How many Fed rate cuts in 2026?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 3097532,
+    "liquidity": 225750,
+    "endDate": "2027-01-01",
+    "dayChange": "0.15%",
+    "vol24h": 14770,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "how-many-fed-rate-cuts-in-2026",
+    "ticker": "will-4-fed-rate-cuts-happen-in-2026",
+    "question": "4 (100 bps)",
+    "eventTitle": "How many Fed rate cuts in 2026?",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 2869175,
+    "liquidity": 193808,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 14179,
+    "updatedAt": "2026-12-05T12:38:18.124439Z",
+    "category": "ECONOMY | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  }
+]
