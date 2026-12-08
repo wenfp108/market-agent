@@ -1,0 +1,587 @@
+[
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+    "question": "No change",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 1.3% | No: 98.8%",
+    "volume": 32967274,
+    "liquidity": 1294317,
+    "endDate": "2026-12-09",
+    "dayChange": "-0.35%",
+    "vol24h": 2449686,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+    "question": "25 bps decrease",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 26602052,
+    "liquidity": 420313,
+    "endDate": "2026-12-09",
+    "dayChange": "-0.35%",
+    "vol24h": 2376533,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+    "question": "50+ bps increase",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 0.9% | No: 99.2%",
+    "volume": 22950033,
+    "liquidity": 975966,
+    "endDate": "2026-12-09",
+    "dayChange": "0.00%",
+    "vol24h": 2249160,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+    "question": "25 bps increase",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 97.7% | No: 2.3%",
+    "volume": 25869657,
+    "liquidity": 1342641,
+    "endDate": "2026-12-09",
+    "dayChange": "0.55%",
+    "vol24h": 2150263,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-december-20260729232808632",
+    "ticker": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+    "question": "50+ bps decrease",
+    "eventTitle": "Fed Decision in December?",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 19273814,
+    "liquidity": 587209,
+    "endDate": "2026-12-09",
+    "dayChange": "-0.10%",
+    "vol24h": 1928748,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-elissa-slotkin-win-the-2028-us-presidential-election",
+    "question": "Elissa Slotkin",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 0.4% | No: 99.7%",
+    "volume": 2382109,
+    "liquidity": 140776,
+    "endDate": "2028-11-08",
+    "dayChange": "0.20%",
+    "vol24h": 639222,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-alexandria-ocasio-cortez-win-the-2028-democratic-presidential-nomination-653",
+    "question": "Alexandria Ocasio-Cortez",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 1.7% | No: 98.4%",
+    "volume": 17053229,
+    "liquidity": 537350,
+    "endDate": "2028-11-08",
+    "dayChange": "-14.45%",
+    "vol24h": 599256,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
+    "question": "Elissa Slotkin",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 1.0% | No: 99.0%",
+    "volume": 3002794,
+    "liquidity": 414875,
+    "endDate": "2028-11-08",
+    "dayChange": "0.55%",
+    "vol24h": 471076,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "ticker": "will-satoshi-move-any-bitcoin-in-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Will Satoshi move any Bitcoin by...?",
+    "prices": "Yes: 2.9% | No: 97.2%",
+    "volume": 20885942,
+    "liquidity": 404754,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.50%",
+    "vol24h": 416441,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+    "ticker": "us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857",
+    "question": "December 31",
+    "eventTitle": "US announces end of Iranian blockade by...?",
+    "prices": "Yes: 8.1% | No: 91.9%",
+    "volume": 8077685,
+    "liquidity": 95505,
+    "endDate": "2027-01-01",
+    "dayChange": "0.80%",
+    "vol24h": 406395,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-shawn-fain-win-the-2028-democratic-presidential-nomination",
+    "question": "Shawn Fain",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 0.5% | No: 99.5%",
+    "volume": 2470747,
+    "liquidity": 270259,
+    "endDate": "2028-11-07",
+    "dayChange": "0.40%",
+    "vol24h": 393769,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+    "ticker": "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+    "question": "Benjamin Netanyahu",
+    "eventTitle": "Prime Minister of Israel after the next election?",
+    "prices": "Yes: 4.4% | No: 95.6%",
+    "volume": 39926818,
+    "liquidity": 311836,
+    "endDate": "2026-10-28",
+    "dayChange": "-2.60%",
+    "vol24h": 323666,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+    "question": "Pete Buttigieg",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 8.3% | No: 91.6%",
+    "volume": 13252744,
+    "liquidity": 302147,
+    "endDate": "2028-11-08",
+    "dayChange": "2.70%",
+    "vol24h": 281338,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+    "question": "↓ 35,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 19.9% | No: 80.2%",
+    "volume": 6254957,
+    "liquidity": 114570,
+    "endDate": "2027-01-01",
+    "dayChange": "0.15%",
+    "vol24h": 257107,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-alexandria-ocasio-cortez-win-the-2028-us-presidential-election",
+    "question": "Alexandria Ocasio-Cortez",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 1.3% | No: 98.8%",
+    "volume": 15264091,
+    "liquidity": 471066,
+    "endDate": "2028-11-08",
+    "dayChange": "-10.40%",
+    "vol24h": 242341,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "russia-military-action-against-eu-country-byptptpt",
+    "ticker": "russia-military-action-against-eu-country-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Russia military action against EU country by...?",
+    "prices": "Yes: 7.6% | No: 92.3%",
+    "volume": 2644983,
+    "liquidity": 172560,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.75%",
+    "vol24h": 236092,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-ro-khanna-win-the-2028-democratic-presidential-nomination",
+    "question": "Ro Khanna",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 2.8% | No: 97.3%",
+    "volume": 12323037,
+    "liquidity": 313807,
+    "endDate": "2028-11-08",
+    "dayChange": "0.75%",
+    "vol24h": 199839,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-general-secretary-of-the-chinese-communist-party",
+    "ticker": "will-li-qiang-be-the-next-general-secretary-of-the-chinese-communist-party",
+    "question": "Li Qiang",
+    "eventTitle": "Next General Secretary of the Chinese Communist Party?",
+    "prices": "Yes: 13.5% | No: 86.5%",
+    "volume": 399001,
+    "liquidity": 133354,
+    "endDate": "2028-01-01",
+    "dayChange": "5.50%",
+    "vol24h": 191954,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-jb-pritzker-win-the-2028-democratic-presidential-nomination-288",
+    "question": "J.B. Pritzker",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 2.8% | No: 97.2%",
+    "volume": 16338711,
+    "liquidity": 210492,
+    "endDate": "2028-11-08",
+    "dayChange": "1.15%",
+    "vol24h": 185066,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-david-lisnard-win-the-2027-french-presidential-election",
+    "question": "David Lisnard",
+    "eventTitle": "Next French Presidential Election",
+    "prices": "Yes: 37.0% | No: 63.0%",
+    "volume": 10863735,
+    "liquidity": 458684,
+    "endDate": "2027-04-19",
+    "dayChange": "2.60%",
+    "vol24h": 183856,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 10.8% | No: 89.2%",
+    "volume": 2827848,
+    "liquidity": 203673,
+    "endDate": "2027-01-01",
+    "dayChange": "0.20%",
+    "vol24h": 162876,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+    "ticker": "will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+    "question": "Gadi Eizenkot",
+    "eventTitle": "Prime Minister of Israel after the next election?",
+    "prices": "Yes: 94.5% | No: 5.5%",
+    "volume": 14356421,
+    "liquidity": 117984,
+    "endDate": "2026-10-28",
+    "dayChange": "3.90%",
+    "vol24h": 155914,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641",
+    "question": "Kamala Harris",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 7.2% | No: 92.8%",
+    "volume": 15410122,
+    "liquidity": 235975,
+    "endDate": "2028-11-08",
+    "dayChange": "2.45%",
+    "vol24h": 149583,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-jd-vance-win-the-2028-republican-presidential-nomination",
+    "question": "J.D. Vance",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 35.0% | No: 65.0%",
+    "volume": 17932810,
+    "liquidity": 285371,
+    "endDate": "2028-11-08",
+    "dayChange": "3.60%",
+    "vol24h": 148552,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "h100-average-rental-price-in-december-2026",
+    "ticker": "h100-average-rental-price-in-december-2026-above-2pt90",
+    "question": "Above $2.90",
+    "eventTitle": "H100 average rental price in December 2026?",
+    "prices": "Yes: 62.5% | No: 37.5%",
+    "volume": 668343,
+    "liquidity": 28310,
+    "endDate": "2027-01-01",
+    "dayChange": "6.00%",
+    "vol24h": 147172,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "next-general-secretary-of-the-chinese-communist-party",
+    "ticker": "will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party",
+    "question": "Xi Jinping",
+    "eventTitle": "Next General Secretary of the Chinese Communist Party?",
+    "prices": "Yes: 85.1% | No: 14.9%",
+    "volume": 418471,
+    "liquidity": 112390,
+    "endDate": "2028-01-01",
+    "dayChange": "-5.45%",
+    "vol24h": 145238,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-greg-abbott-win-the-2028-republican-presidential-nomination",
+    "question": "Greg Abbott",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 22301876,
+    "liquidity": 1130306,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 144365,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-ro-khanna-win-the-2028-us-presidential-election",
+    "question": "Ro Khanna",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 1.4% | No: 98.7%",
+    "volume": 11461841,
+    "liquidity": 171955,
+    "endDate": "2028-11-08",
+    "dayChange": "0.20%",
+    "vol24h": 142848,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "bitcoin-above-on-december-8-2026",
+    "ticker": "bitcoin-above-50k-on-december-8-2026",
+    "question": "50,000",
+    "eventTitle": "Bitcoin above ___ on December 8?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 209558,
+    "liquidity": 61540,
+    "endDate": "2026-12-08",
+    "dayChange": "-15.55%",
+    "vol24h": 127084,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-wes-moore-win-the-2028-democratic-presidential-nomination-714",
+    "question": "Wes Moore",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 2.4% | No: 97.7%",
+    "volume": 19068416,
+    "liquidity": 323509,
+    "endDate": "2028-11-08",
+    "dayChange": "0.20%",
+    "vol24h": 125342,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "h100-average-rental-price-in-december-2026",
+    "ticker": "h100-average-rental-price-in-december-2026-above-3pt10",
+    "question": "Above $3.10",
+    "eventTitle": "H100 average rental price in December 2026?",
+    "prices": "Yes: 19.5% | No: 80.5%",
+    "volume": 773382,
+    "liquidity": 51851,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 124369,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "largest-company-end-of-december-2026",
+    "ticker": "will-microsoft-be-the-largest-company-in-the-world-by-market-cap-on-december-31-481",
+    "question": "Microsoft",
+    "eventTitle": "Largest Company end of December 2026?",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 1599907,
+    "liquidity": 240624,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 25915,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY | TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "largest-company-end-of-december-2026",
+    "ticker": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+    "question": "NVIDIA",
+    "eventTitle": "Largest Company end of December 2026?",
+    "prices": "Yes: 1.0% | No: 99.0%",
+    "volume": 2658997,
+    "liquidity": 132646,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.20%",
+    "vol24h": 16356,
+    "updatedAt": "2026-12-08T15:58:31.709947Z",
+    "category": "ECONOMY | TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  }
+]
