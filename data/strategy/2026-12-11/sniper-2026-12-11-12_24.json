@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+    "question": "25 bps increase",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 66.5% | No: 33.5%",
+    "volume": 3140656,
+    "liquidity": 592185,
+    "endDate": "2027-01-28",
+    "dayChange": "0.00%",
+    "vol24h": 635276,
+    "spread": "1.00%",
+    "sortOrder": 3,
+    "updatedAt": "2026-12-11T12:19:50.72299Z",
+    "engine": "sniper",
+    "core_topic": "Fed decision in {month}?",
+    "category": "ECONOMY",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+    "question": "No change",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 31.5% | No: 68.5%",
+    "volume": 2760394,
+    "liquidity": 607947,
+    "endDate": "2027-01-28",
+    "dayChange": "0.00%",
+    "vol24h": 761536,
+    "spread": "1.00%",
+    "sortOrder": 2,
+    "updatedAt": "2026-12-11T12:19:50.72299Z",
+    "engine": "sniper",
+    "core_topic": "Fed decision in {month}?",
+    "category": "ECONOMY",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+    "question": "50+ bps decrease",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 0.8% | No: 99.3%",
+    "volume": 2134268,
+    "liquidity": 199233,
+    "endDate": "2027-01-28",
+    "dayChange": "0.00%",
+    "vol24h": 553962,
+    "spread": "0.10%",
+    "sortOrder": 0,
+    "updatedAt": "2026-12-11T12:19:50.72299Z",
+    "engine": "sniper",
+    "core_topic": "Fed decision in {month}?",
+    "category": "ECONOMY",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+    "question": "25 bps decrease",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 0.9% | No: 99.1%",
+    "volume": 2129909,
+    "liquidity": 352792,
+    "endDate": "2027-01-28",
+    "dayChange": "0.10%",
+    "vol24h": 467909,
+    "spread": "0.10%",
+    "sortOrder": 1,
+    "updatedAt": "2026-12-11T12:19:50.72299Z",
+    "engine": "sniper",
+    "core_topic": "Fed decision in {month}?",
+    "category": "ECONOMY",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+    "question": "50+ bps increase",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 1.1% | No: 98.9%",
+    "volume": 1593367,
+    "liquidity": 163172,
+    "endDate": "2027-01-28",
+    "dayChange": "-0.10%",
+    "vol24h": 377389,
+    "spread": "0.10%",
+    "sortOrder": 4,
+    "updatedAt": "2026-12-11T12:19:50.72299Z",
+    "engine": "sniper",
+    "core_topic": "Fed decision in {month}?",
+    "category": "ECONOMY",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  }
+]
