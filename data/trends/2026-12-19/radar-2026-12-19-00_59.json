@@ -1,0 +1,566 @@
+[
+  {
+    "slug": "trump-out-as-president-before-2027",
+    "ticker": "trump-out-as-president-before-2027",
+    "question": "Trump out as President before 2027?",
+    "eventTitle": "Trump out as President before 2027?",
+    "prices": "Yes: 0.4% | No: 99.7%",
+    "volume": 17655384,
+    "liquidity": 622393,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 312965,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "russia-x-ukraine-ceasefire-by",
+    "ticker": "russia-x-ukraine-ceasefire-by-december-31-2026",
+    "question": "December 31",
+    "eventTitle": "Russia x Ukraine Ceasefire by...?",
+    "prices": "Yes: 6.7% | No: 93.3%",
+    "volume": 3013088,
+    "liquidity": 93951,
+    "endDate": "2027-01-01",
+    "dayChange": "3.45%",
+    "vol24h": 300843,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-cuba-in-2026",
+    "ticker": "will-the-us-invade-cuba-in-2026",
+    "question": "Will the U.S. invade Cuba in 2026?",
+    "eventTitle": "Will the U.S. invade Cuba in 2026?",
+    "prices": "Yes: 4.5% | No: 95.5%",
+    "volume": 4422865,
+    "liquidity": 111368,
+    "endDate": "2027-01-01",
+    "dayChange": "0.20%",
+    "vol24h": 240936,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-mike-johnson-win-the-2028-republican-presidential-nomination",
+    "question": "Mike Johnson",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 1752823,
+    "liquidity": 262416,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 209795,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-anthropics-valuation-hit-by-december-31",
+    "ticker": "will-anthropics-valuation-hit-high-2pt0t-by-december-31-922",
+    "question": "↑$2.0T",
+    "eventTitle": "Will Anthropic’s valuation hit __ by December 31?",
+    "prices": "Yes: 100.0% | No: 0.1%",
+    "volume": 1881543,
+    "liquidity": 84488,
+    "endDate": "2027-01-05",
+    "dayChange": "48.45%",
+    "vol24h": 197198,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-china-invade-taiwan-before-2027",
+    "ticker": "will-china-invade-taiwan-before-2027",
+    "question": "Will China invade Taiwan by end of 2026?",
+    "eventTitle": "Will China invade Taiwan by end of 2026?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 49246091,
+    "liquidity": 320830,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 195041,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+    "ticker": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+    "question": "December 31",
+    "eventTitle": "Will Russia announce a new forced mobilization by...?",
+    "prices": "Yes: 22.3% | No: 77.8%",
+    "volume": 508362,
+    "liquidity": 61295,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.85%",
+    "vol24h": 183883,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "ticker": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "question": "Will the Iranian regime fall before 2027?",
+    "eventTitle": "Will the Iranian regime fall before 2027?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 34005368,
+    "liquidity": 536116,
+    "endDate": "2027-01-01",
+    "dayChange": "0.10%",
+    "vol24h": 128120,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+    "question": "↑ 90,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 5538013,
+    "liquidity": 240104,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.20%",
+    "vol24h": 128032,
+    "updatedAt": "2026-12-19T00:54:19.513212Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "bab-el-mandeb-strait-effectively-closed-by",
+    "ticker": "bab-el-mandeb-strait-effectively-closed-by-december-31-983-117-222-252",
+    "question": "December 31",
+    "eventTitle": "Bab el-Mandeb Strait effectively closed by...?",
+    "prices": "Yes: 1.1% | No: 98.9%",
+    "volume": 2818179,
+    "liquidity": 63488,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.00%",
+    "vol24h": 122065,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | ECONOMY | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-on-december-18-2026",
+    "ticker": "will-bitcoin-dip-to-43k-on-december-18-2026",
+    "question": "↓ 43,000",
+    "eventTitle": "What price will Bitcoin hit on December 18?",
+    "prices": "Yes: 0.9% | No: 99.1%",
+    "volume": 117998,
+    "liquidity": 32371,
+    "endDate": "2026-12-19",
+    "dayChange": "0.00%",
+    "vol24h": 117998,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+    "question": "↓ 30,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 2.3% | No: 97.7%",
+    "volume": 3233025,
+    "liquidity": 126239,
+    "endDate": "2027-01-01",
+    "dayChange": "-2.15%",
+    "vol24h": 108398,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+    "question": "↓ 35,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 8.0% | No: 92.0%",
+    "volume": 7628491,
+    "liquidity": 150576,
+    "endDate": "2027-01-01",
+    "dayChange": "-4.25%",
+    "vol24h": 103291,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+    "ticker": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
+    "question": "December 31",
+    "eventTitle": "Will the US confirm that aliens exist by...?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 50449610,
+    "liquidity": 1454890,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 101138,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 3.8% | No: 96.3%",
+    "volume": 4560988,
+    "liquidity": 270921,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.30%",
+    "vol24h": 95601,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-john-mcentee-win-the-2028-us-presidential-election",
+    "question": "John McEntee",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 0.7% | No: 99.3%",
+    "volume": 247897,
+    "liquidity": 312315,
+    "endDate": "2028-11-08",
+    "dayChange": "0.30%",
+    "vol24h": 95011,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "ticker": "will-bitcoin-reach-50k-december-14-20-2026",
+    "question": "↑ 50,000",
+    "eventTitle": "What price will Bitcoin hit December 14-20?",
+    "prices": "Yes: 4.8% | No: 95.2%",
+    "volume": 270170,
+    "liquidity": 53166,
+    "endDate": "2026-12-21",
+    "dayChange": "-1.70%",
+    "vol24h": 94172,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "ticker": "will-bitcoin-dip-to-40k-in-december-2026",
+    "question": "↓ 40,000",
+    "eventTitle": "What price will Bitcoin hit in December?",
+    "prices": "Yes: 26.6% | No: 73.4%",
+    "volume": 893365,
+    "liquidity": 89613,
+    "endDate": "2027-01-01",
+    "dayChange": "-10.85%",
+    "vol24h": 88997,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "xi-jinping-out-before-2027",
+    "ticker": "xi-jinping-out-before-2027",
+    "question": "Xi Jinping out before 2027?",
+    "eventTitle": "Xi Jinping out before 2027?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 19058752,
+    "liquidity": 595969,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 87233,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-on-december-18-2026",
+    "ticker": "will-bitcoin-dip-to-42k-on-december-18-2026",
+    "question": "↓ 42,000",
+    "eventTitle": "What price will Bitcoin hit on December 18?",
+    "prices": "Yes: 0.5% | No: 99.5%",
+    "volume": 86204,
+    "liquidity": 31454,
+    "endDate": "2026-12-19",
+    "dayChange": "0.00%",
+    "vol24h": 86204,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+    "ticker": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+    "question": "4",
+    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
+    "prices": "Yes: 29.5% | No: 70.5%",
+    "volume": 693471,
+    "liquidity": 97938,
+    "endDate": "2027-01-01",
+    "dayChange": "-14.00%",
+    "vol24h": 84867,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
+    "ticker": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
+    "question": "December 31",
+    "eventTitle": "Pete Hegseth out as Secretary of Defense by...",
+    "prices": "Yes: 4.7% | No: 95.3%",
+    "volume": 4257762,
+    "liquidity": 119915,
+    "endDate": "2027-01-01",
+    "dayChange": "0.90%",
+    "vol24h": 78499,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-marco-rubio-win-the-2028-us-presidential-election",
+    "question": "Marco Rubio",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 9.4% | No: 90.5%",
+    "volume": 14404590,
+    "liquidity": 400384,
+    "endDate": "2028-11-08",
+    "dayChange": "-2.10%",
+    "vol24h": 78193,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-david-lisnard-win-the-2027-french-presidential-election",
+    "question": "David Lisnard",
+    "eventTitle": "French Presidential Election Winner",
+    "prices": "Yes: 32.3% | No: 67.8%",
+    "volume": 12661481,
+    "liquidity": 574348,
+    "endDate": "2027-04-19",
+    "dayChange": "-2.30%",
+    "vol24h": 78063,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "ticker": "will-bitcoin-dip-to-35k-in-december-2026",
+    "question": "↓ 35,000",
+    "eventTitle": "What price will Bitcoin hit in December?",
+    "prices": "Yes: 8.5% | No: 91.5%",
+    "volume": 876637,
+    "liquidity": 104595,
+    "endDate": "2027-01-01",
+    "dayChange": "-5.00%",
+    "vol24h": 77130,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "venezuela-leader-end-of-2026",
+    "ticker": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+    "question": "Nicolás Maduro",
+    "eventTitle": "Venezuela leader end of 2026?",
+    "prices": "Yes: 84.8% | No: 15.3%",
+    "volume": 6199292,
+    "liquidity": 125371,
+    "endDate": "2027-01-01",
+    "dayChange": "1.45%",
+    "vol24h": 75047,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "ticker": "will-bitcoin-reach-48k-december-14-20-2026",
+    "question": "↑ 48,000",
+    "eventTitle": "What price will Bitcoin hit December 14-20?",
+    "prices": "Yes: 24.5% | No: 75.5%",
+    "volume": 251967,
+    "liquidity": 41463,
+    "endDate": "2026-12-21",
+    "dayChange": "1.00%",
+    "vol24h": 74477,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
+    "question": "Marco Rubio",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 20.5% | No: 79.5%",
+    "volume": 12921317,
+    "liquidity": 507240,
+    "endDate": "2028-11-08",
+    "dayChange": "-4.10%",
+    "vol24h": 71710,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "btc-updown-15m-1797641100",
+    "ticker": "btc-updown-15m-1797641100",
+    "question": "Bitcoin Up or Down - December 18, 7:45PM-8:00PM ET",
+    "eventTitle": "Bitcoin Up or Down - December 18, 7:45PM-8:00PM ET",
+    "prices": "Up: 99.5% | Down: 0.5%",
+    "volume": 71637,
+    "liquidity": 54650,
+    "endDate": "2026-12-19",
+    "dayChange": "49.50%",
+    "vol24h": 71637,
+    "updatedAt": "2026-12-19T00:59:31.446314Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "russia-x-ukraine-ceasefire-by",
+    "ticker": "russia-x-ukraine-ceasefire-by-march-31-2027",
+    "question": "March 31, 2027",
+    "eventTitle": "Russia x Ukraine Ceasefire by...?",
+    "prices": "Yes: 17.0% | No: 83.0%",
+    "volume": 556197,
+    "liquidity": 71174,
+    "endDate": "2027-04-01",
+    "dayChange": "3.50%",
+    "vol24h": 68851,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "largest-ipo-by-market-cap-in-2026-287",
+    "ticker": "will-spacex-have-the-highest-ipo-market-cap-2026-516",
+    "question": "SpaceX",
+    "eventTitle": "Largest IPO by market cap in 2026?",
+    "prices": "Yes: 99.7% | No: 0.4%",
+    "volume": 2024673,
+    "liquidity": 205901,
+    "endDate": "2027-01-02",
+    "dayChange": "0.30%",
+    "vol24h": 67565,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "cloudflare-ceos-encryption-warning-what-was-found",
+    "ticker": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
+    "question": "Elliptic-curve weakness",
+    "eventTitle": "Cloudflare CEO's encryption warning: what was found?",
+    "prices": "Yes: 66.5% | No: 33.5%",
+    "volume": 272847,
+    "liquidity": 28980,
+    "endDate": "2027-04-01",
+    "dayChange": "19.50%",
+    "vol24h": 61932,
+    "updatedAt": "2026-12-19T00:58:19.608511Z",
+    "category": "CRYPTO | TECH",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  }
+]
