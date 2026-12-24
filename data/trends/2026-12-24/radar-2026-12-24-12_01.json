@@ -1,0 +1,625 @@
+[
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+    "question": "25 bps increase",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 87.5% | No: 12.5%",
+    "volume": 6804254,
+    "liquidity": 1195931,
+    "endDate": "2027-01-28",
+    "dayChange": "3.00%",
+    "vol24h": 441054,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+    "question": "50+ bps increase",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 1.0% | No: 99.0%",
+    "volume": 3762662,
+    "liquidity": 236064,
+    "endDate": "2027-01-28",
+    "dayChange": "0.20%",
+    "vol24h": 417158,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-variational-launch-a-token-in-2025",
+    "ticker": "will-variational-launch-a-token-by-december-31-2026-577-621",
+    "question": "December 31, 2026",
+    "eventTitle": "Will Variational launch a token by ___ ?",
+    "prices": "Yes: 47.9% | No: 52.1%",
+    "volume": 1976854,
+    "liquidity": 39591,
+    "endDate": "2027-01-01",
+    "dayChange": "18.85%",
+    "vol24h": 361834,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+    "question": "No change",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 11.5% | No: 88.5%",
+    "volume": 5591681,
+    "liquidity": 844458,
+    "endDate": "2027-01-28",
+    "dayChange": "-3.00%",
+    "vol24h": 358503,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "venezuela-leader-end-of-2026",
+    "ticker": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+    "question": "Nicolás Maduro",
+    "eventTitle": "Venezuela leader end of 2026?",
+    "prices": "Yes: 99.4% | No: 0.7%",
+    "volume": 6882916,
+    "liquidity": 193161,
+    "endDate": "2027-01-01",
+    "dayChange": "9.85%",
+    "vol24h": 300168,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-chris-van-hollen-win-the-2028-us-presidential-election",
+    "question": "Chris Van Hollen",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 0.5% | No: 99.5%",
+    "volume": 1258658,
+    "liquidity": 271768,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 292259,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+    "question": "↓ 30,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 0.9% | No: 99.2%",
+    "volume": 3695531,
+    "liquidity": 201872,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.40%",
+    "vol24h": 253769,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "us-strike-on-cuba-by",
+    "ticker": "us-strike-on-cuba-by-december-31",
+    "question": "December 31",
+    "eventTitle": "US military action against Cuba by...?",
+    "prices": "Yes: 7.3% | No: 92.7%",
+    "volume": 6159835,
+    "liquidity": 89310,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.50%",
+    "vol24h": 222207,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-iran-before-2027",
+    "ticker": "will-the-us-invade-iran-before-2027",
+    "question": "Will the U.S. invade Iran before 2027?",
+    "eventTitle": "Will the U.S. invade Iran before 2027?",
+    "prices": "Yes: 0.5% | No: 99.5%",
+    "volume": 85032798,
+    "liquidity": 773144,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 215318,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+    "question": "↓ 40,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 6.8% | No: 93.2%",
+    "volume": 8690173,
+    "liquidity": 127159,
+    "endDate": "2027-01-01",
+    "dayChange": "-7.65%",
+    "vol24h": 213218,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
+    "question": "↓ 25,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 0.5% | No: 99.5%",
+    "volume": 3474907,
+    "liquidity": 269530,
+    "endDate": "2027-01-01",
+    "dayChange": "0.25%",
+    "vol24h": 174855,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-scott-colom-win-the-2028-democratic-presidential-nomination",
+    "question": "Scott Colom",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 1783747,
+    "liquidity": 1122519,
+    "endDate": "2028-11-07",
+    "dayChange": "0.00%",
+    "vol24h": 161041,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "trump-out-as-president-before-2027",
+    "ticker": "trump-out-as-president-before-2027",
+    "question": "Trump out as President before 2027?",
+    "eventTitle": "Trump out as President before 2027?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 19301048,
+    "liquidity": 682622,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 156662,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-cuba-in-2026",
+    "ticker": "will-the-us-invade-cuba-in-2026",
+    "question": "Will the U.S. invade Cuba in 2026?",
+    "eventTitle": "Will the U.S. invade Cuba in 2026?",
+    "prices": "Yes: 4.1% | No: 95.9%",
+    "volume": 4879973,
+    "liquidity": 152968,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.40%",
+    "vol24h": 155792,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-john-mcentee-win-the-2028-us-presidential-election",
+    "question": "John McEntee",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 3.9% | No: 96.1%",
+    "volume": 948792,
+    "liquidity": 532188,
+    "endDate": "2028-11-08",
+    "dayChange": "-0.20%",
+    "vol24h": 146428,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "russia-x-ukraine-ceasefire-by",
+    "ticker": "russia-x-ukraine-ceasefire-by-december-31-2026",
+    "question": "December 31",
+    "eventTitle": "Russia x Ukraine Ceasefire by...?",
+    "prices": "Yes: 3.6% | No: 96.4%",
+    "volume": 3367597,
+    "liquidity": 123232,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.80%",
+    "vol24h": 143865,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "venezuela-leader-end-of-2026",
+    "ticker": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+    "question": "Delcy Rodríguez",
+    "eventTitle": "Venezuela leader end of 2026?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 4887666,
+    "liquidity": 183361,
+    "endDate": "2027-01-01",
+    "dayChange": "-8.60%",
+    "vol24h": 135725,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "REFLEXIVITY_TREND",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+    "question": "↓ 35,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 1.7% | No: 98.3%",
+    "volume": 8217689,
+    "liquidity": 231153,
+    "endDate": "2027-01-01",
+    "dayChange": "-2.45%",
+    "vol24h": 134017,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "ticker": "will-satoshi-move-any-bitcoin-in-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Will Satoshi move any Bitcoin by...?",
+    "prices": "Yes: 1.3% | No: 98.7%",
+    "volume": 23477403,
+    "liquidity": 197237,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.25%",
+    "vol24h": 119670,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "ticker": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "eventTitle": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "prices": "Yes: 85.7% | No: 14.3%",
+    "volume": 248894,
+    "liquidity": 20453,
+    "endDate": "2027-01-01",
+    "dayChange": "6.50%",
+    "vol24h": 107236,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "ticker": "will-bitcoin-reach-50k-in-december-2026-from-december-10",
+    "question": "↑ 50,000",
+    "eventTitle": "What price will Bitcoin hit in December?",
+    "prices": "Yes: 63.5% | No: 36.5%",
+    "volume": 465789,
+    "liquidity": 70616,
+    "endDate": "2027-01-01",
+    "dayChange": "12.00%",
+    "vol24h": 106041,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-sara-nelson-win-the-2028-democratic-presidential-nomination",
+    "question": "Sara Nelson",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 0.4% | No: 99.7%",
+    "volume": 814842,
+    "liquidity": 404132,
+    "endDate": "2028-11-07",
+    "dayChange": "0.00%",
+    "vol24h": 103715,
+    "updatedAt": "2026-12-24T11:58:03.988421Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+    "question": "50+ bps decrease",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 4040723,
+    "liquidity": 324109,
+    "endDate": "2027-01-28",
+    "dayChange": "0.00%",
+    "vol24h": 99074,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "xi-jinping-out-before-2027",
+    "ticker": "xi-jinping-out-before-2027",
+    "question": "Xi Jinping out before 2027?",
+    "eventTitle": "Xi Jinping out before 2027?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 19399955,
+    "liquidity": 566314,
+    "endDate": "2027-01-01",
+    "dayChange": "0.10%",
+    "vol24h": 98487,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "fed-decision-in-january-20260729233815502",
+    "ticker": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+    "question": "25 bps decrease",
+    "eventTitle": "Fed Decision in January?",
+    "prices": "Yes: 0.4% | No: 99.7%",
+    "volume": 4494895,
+    "liquidity": 690724,
+    "endDate": "2027-01-28",
+    "dayChange": "0.00%",
+    "vol24h": 89913,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "us-recession-by-end-of-2026",
+    "ticker": "us-recession-by-end-of-2026",
+    "question": "US recession by end of 2026?",
+    "eventTitle": "US recession by end of 2026?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 2757021,
+    "liquidity": 136513,
+    "endDate": "2027-01-31",
+    "dayChange": "-0.65%",
+    "vol24h": 89212,
+    "updatedAt": "2026-12-24T11:56:05.492018Z",
+    "category": "ECONOMY",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "iran-leadership-change-by",
+    "ticker": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+    "question": "December 31, 2026",
+    "eventTitle": "Iran leadership change by...?",
+    "prices": "Yes: 1.0% | No: 99.0%",
+    "volume": 7374989,
+    "liquidity": 156411,
+    "endDate": "2027-01-01",
+    "dayChange": "0.05%",
+    "vol24h": 88034,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "ticker": "will-bitcoin-reach-90000-by-december-31-2026-113-862-581-343",
+    "question": "↑ 90,000",
+    "eventTitle": "What price will Bitcoin hit in 2026?",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 5675440,
+    "liquidity": 193889,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 83549,
+    "updatedAt": "2026-12-24T11:54:04.914077Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "bitcoin-above-on-december-24-2026",
+    "ticker": "bitcoin-above-50k-on-december-24-2026",
+    "question": "50,000",
+    "eventTitle": "Bitcoin above ___ on December 24?",
+    "prices": "Yes: 5.8% | No: 94.3%",
+    "volume": 106852,
+    "liquidity": 33468,
+    "endDate": "2026-12-24",
+    "dayChange": "-1.55%",
+    "vol24h": 83402,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "putin-out-before-2027",
+    "ticker": "putin-out-before-2027-346",
+    "question": "December 31, 2026",
+    "eventTitle": "Putin out as President of Russia by...?",
+    "prices": "Yes: 0.4% | No: 99.7%",
+    "volume": 30512895,
+    "liquidity": 261214,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.05%",
+    "vol24h": 80757,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "b200-average-rental-price-in-march-2027",
+    "ticker": "b200-average-rental-price-in-march-2027-above-10pt00",
+    "question": "Above $10.00",
+    "eventTitle": "B200 average rental price in March 2027?",
+    "prices": "Yes: 10.5% | No: 89.5%",
+    "volume": 328295,
+    "liquidity": 53564,
+    "endDate": "2027-04-01",
+    "dayChange": "-4.50%",
+    "vol24h": 68178,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "which-company-has-best-ai-model-end-of-2026",
+    "ticker": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+    "question": "Anthropic",
+    "eventTitle": "Which company has best AI model end of 2026?",
+    "prices": "Yes: 9.5% | No: 90.5%",
+    "volume": 1485229,
+    "liquidity": 38301,
+    "endDate": "2027-01-01",
+    "dayChange": "-4.00%",
+    "vol24h": 55632,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 0.9% | No: 99.1%",
+    "volume": 5021442,
+    "liquidity": 129451,
+    "endDate": "2027-01-01",
+    "dayChange": "0.10%",
+    "vol24h": 52040,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "h200-average-rental-price-in-december-2026",
+    "ticker": "h200-average-rental-price-in-december-2026-above-5pt75",
+    "question": "Above $5.75",
+    "eventTitle": "H200 average rental price in December 2026?",
+    "prices": "Yes: 2.1% | No: 97.9%",
+    "volume": 128240,
+    "liquidity": 232565,
+    "endDate": "2027-01-01",
+    "dayChange": "-2.55%",
+    "vol24h": 15815,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "question": "March 31, 2027",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 13.5% | No: 86.5%",
+    "volume": 1836069,
+    "liquidity": 195211,
+    "endDate": "2027-04-01",
+    "dayChange": "0.50%",
+    "vol24h": 8187,
+    "updatedAt": "2026-12-24T12:00:04.958051Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  }
+]
