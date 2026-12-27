@@ -1,0 +1,599 @@
+[
+  {
+    "slug": "us-strike-on-cuba-by",
+    "ticker": "us-strike-on-cuba-by-december-31",
+    "question": "December 31",
+    "eventTitle": "US strike on Cuba by...?",
+    "prices": "Yes: 15.3% | No: 84.7%",
+    "volume": 7751668,
+    "liquidity": 154294,
+    "endDate": "2027-01-01",
+    "dayChange": "-2.20%",
+    "vol24h": 983451,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-cuba-in-2026",
+    "ticker": "will-the-us-invade-cuba-in-2026",
+    "question": "Will the U.S. invade Cuba in 2026?",
+    "eventTitle": "Will the U.S. invade Cuba in 2026?",
+    "prices": "Yes: 5.8% | No: 94.3%",
+    "volume": 6123155,
+    "liquidity": 255779,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.10%",
+    "vol24h": 849242,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "presidential-election-winner-2028",
+    "ticker": "will-john-mcentee-win-the-2028-us-presidential-election",
+    "question": "John McEntee",
+    "eventTitle": "Presidential Election Winner 2028",
+    "prices": "Yes: 4.0% | No: 96.0%",
+    "volume": 1376578,
+    "liquidity": 294940,
+    "endDate": "2028-11-08",
+    "dayChange": "0.10%",
+    "vol24h": 376391,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "putin-out-before-2027",
+    "ticker": "putin-out-before-2027-346",
+    "question": "December 31, 2026",
+    "eventTitle": "Putin out as President of Russia by...?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 30947644,
+    "liquidity": 266220,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 322295,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "ticker": "israel-x-iran-ceasefire-continues-through-december-28",
+    "question": "December 28",
+    "eventTitle": "Israel x Iran ceasefire continues through...?",
+    "prices": "Yes: 97.5% | No: 2.5%",
+    "volume": 619304,
+    "liquidity": 31271,
+    "endDate": "2026-12-29",
+    "dayChange": "1.15%",
+    "vol24h": 274130,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "ticker": "will-satoshi-move-any-bitcoin-in-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Will Satoshi move any Bitcoin by...?",
+    "prices": "Yes: 0.8% | No: 99.2%",
+    "volume": 24389466,
+    "liquidity": 198139,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.15%",
+    "vol24h": 220671,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-andrew-yang-win-the-2028-democratic-presidential-nomination",
+    "question": "Andrew Yang",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 0.1% | No: 99.9%",
+    "volume": 49707406,
+    "liquidity": 1741411,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 199011,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "ticker": "will-satoshi-move-any-bitcoin-by-june-30-2027",
+    "question": "June 30, 2027",
+    "eventTitle": "Will Satoshi move any Bitcoin by...?",
+    "prices": "Yes: 18.5% | No: 81.5%",
+    "volume": 1321667,
+    "liquidity": 106753,
+    "endDate": "2027-07-01",
+    "dayChange": "2.00%",
+    "vol24h": 160342,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "CRYPTO",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "ticker": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "question": "Will the Iranian regime fall before 2027?",
+    "eventTitle": "Will the Iranian regime fall before 2027?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 35029911,
+    "liquidity": 820007,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 150931,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "ticker": "israel-x-iran-ceasefire-continues-through-december-31-415",
+    "question": "December 31",
+    "eventTitle": "Israel x Iran ceasefire continues through...?",
+    "prices": "Yes: 93.0% | No: 7.0%",
+    "volume": 6048361,
+    "liquidity": 53676,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.50%",
+    "vol24h": 134811,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-john-mcentee-win-the-2028-republican-presidential-nomination",
+    "question": "John McEntee",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 8.5% | No: 91.5%",
+    "volume": 3175482,
+    "liquidity": 633771,
+    "endDate": "2028-11-07",
+    "dayChange": "1.00%",
+    "vol24h": 130152,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "cuban-regime-falls-in-2026",
+    "ticker": "cuban-regime-falls-in-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Cuban regime falls by...?",
+    "prices": "Yes: 2.4% | No: 97.6%",
+    "volume": 2503794,
+    "liquidity": 144395,
+    "endDate": "2027-01-01",
+    "dayChange": "-1.45%",
+    "vol24h": 120953,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "will-the-us-invade-iran-before-2027",
+    "ticker": "will-the-us-invade-iran-before-2027",
+    "question": "Will the U.S. invade Iran before 2027?",
+    "eventTitle": "Will the U.S. invade Iran before 2027?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 85429437,
+    "liquidity": 336238,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 112998,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "which-company-has-best-ai-model-end-of-2026",
+    "ticker": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+    "question": "Google",
+    "eventTitle": "Which company has best AI model end of 2026?",
+    "prices": "Yes: 7.4% | No: 92.6%",
+    "volume": 2000321,
+    "liquidity": 77313,
+    "endDate": "2027-01-01",
+    "dayChange": "0.80%",
+    "vol24h": 105128,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "TECH",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "republican-presidential-nominee-2028",
+    "ticker": "will-mike-johnson-win-the-2028-republican-presidential-nomination",
+    "question": "Mike Johnson",
+    "eventTitle": "Republican Presidential Nominee 2028",
+    "prices": "Yes: 0.1% | No: 100.0%",
+    "volume": 1897887,
+    "liquidity": 409464,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 99064,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "democratic-presidential-nominee-2028",
+    "ticker": "will-pete-buttigieg-win-the-2028-democratic-presidential-nomination-687",
+    "question": "Pete Buttigieg",
+    "eventTitle": "Democratic Presidential Nominee 2028",
+    "prices": "Yes: 7.1% | No: 92.8%",
+    "volume": 13444992,
+    "liquidity": 506596,
+    "endDate": "2028-11-08",
+    "dayChange": "0.00%",
+    "vol24h": 97113,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-xavier-bertrand-win-the-2027-french-presidential-election",
+    "question": "Xavier Bertrand",
+    "eventTitle": "French Presidential Election Winner",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 7895392,
+    "liquidity": 410003,
+    "endDate": "2027-04-19",
+    "dayChange": "0.00%",
+    "vol24h": 94265,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
+    "question": "Jean-Luc Mélenchon",
+    "eventTitle": "French Presidential Election Winner",
+    "prices": "Yes: 10.5% | No: 89.5%",
+    "volume": 6399845,
+    "liquidity": 938092,
+    "endDate": "2027-04-19",
+    "dayChange": "0.00%",
+    "vol24h": 91704,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-jordan-bardella-win-the-2027-french-presidential-election",
+    "question": "Jordan Bardella",
+    "eventTitle": "French Presidential Election Winner",
+    "prices": "Yes: 1.1% | No: 98.9%",
+    "volume": 5503216,
+    "liquidity": 446511,
+    "endDate": "2027-04-19",
+    "dayChange": "-0.40%",
+    "vol24h": 86600,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "next-french-presidential-election",
+    "ticker": "will-dominique-de-villepin-win-the-2027-french-presidential-election",
+    "question": "Dominique de Villepin",
+    "eventTitle": "French Presidential Election Winner",
+    "prices": "Yes: 1.1% | No: 99.0%",
+    "volume": 5975876,
+    "liquidity": 259929,
+    "endDate": "2027-04-19",
+    "dayChange": "0.00%",
+    "vol24h": 84954,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | WORLD",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "houthis-capture-taiz-byptptpt-castle",
+    "ticker": "houthis-capture-taiz-city-by-december-31",
+    "question": "December 31, 2026",
+    "eventTitle": "Houthis capture Taiz by...? (castle)",
+    "prices": "Yes: 65.3% | No: 34.7%",
+    "volume": 488419,
+    "liquidity": 64058,
+    "endDate": "2027-01-01",
+    "dayChange": "27.70%",
+    "vol24h": 77465,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "russia-x-ukraine-ceasefire-by",
+    "ticker": "russia-x-ukraine-ceasefire-by-december-31-2026",
+    "question": "December 31",
+    "eventTitle": "Russia x Ukraine Ceasefire by...?",
+    "prices": "Yes: 0.9% | No: 99.1%",
+    "volume": 3609414,
+    "liquidity": 119387,
+    "endDate": "2027-01-01",
+    "dayChange": "-0.10%",
+    "vol24h": 76673,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+    "ticker": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+    "question": "4",
+    "eventTitle": "How many Jensen Huang affairs will be reported by December 31?",
+    "prices": "Yes: 71.5% | No: 28.5%",
+    "volume": 941889,
+    "liquidity": 21481,
+    "endDate": "2027-01-01",
+    "dayChange": "8.50%",
+    "vol24h": 75488,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "REFLEXIVITY_TREND"
+    ]
+  },
+  {
+    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+    "ticker": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
+    "question": "December 31",
+    "eventTitle": "Miguel Díaz-Canel out as leader of Cuba by...?",
+    "prices": "Yes: 7.8% | No: 92.2%",
+    "volume": 1432948,
+    "liquidity": 121098,
+    "endDate": "2027-01-01",
+    "dayChange": "-2.30%",
+    "vol24h": 71819,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
+    "ticker": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
+    "question": "December 31",
+    "eventTitle": "Cuba leader Miguel Diaz-Canel in US custody by...?",
+    "prices": "Yes: 4.5% | No: 95.5%",
+    "volume": 295963,
+    "liquidity": 124013,
+    "endDate": "2027-01-01",
+    "dayChange": "0.90%",
+    "vol24h": 69502,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "trump-out-as-president-before-2027",
+    "ticker": "trump-out-as-president-before-2027",
+    "question": "Trump out as President before 2027?",
+    "eventTitle": "Trump out as President before 2027?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 20081745,
+    "liquidity": 435542,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 68552,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "clarity-act-signed-into-law-in-2026",
+    "ticker": "clarity-act-signed-into-law-in-2026",
+    "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+    "eventTitle": "Clarity Act (H.R.3633) signed into law in 2026?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 27352689,
+    "liquidity": 210903,
+    "endDate": "2027-01-01",
+    "dayChange": "0.20%",
+    "vol24h": 66780,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | CRYPTO",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+    "question": "December 31, 2026",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 0.4% | No: 99.6%",
+    "volume": 5261125,
+    "liquidity": 109920,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 66002,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "cuban-regime-falls-in-2026",
+    "ticker": "cuban-regime-falls-by-june-30-2027",
+    "question": "June 30, 2027",
+    "eventTitle": "Cuban regime falls by...?",
+    "prices": "Yes: 28.5% | No: 71.5%",
+    "volume": 445714,
+    "liquidity": 92810,
+    "endDate": "2027-07-01",
+    "dayChange": "-3.00%",
+    "vol24h": 65768,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+    "ticker": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+    "question": "December 31, 2026",
+    "eventTitle": "US-Iran effective ceasefire continues through...?",
+    "prices": "Yes: 86.0% | No: 14.0%",
+    "volume": 722750,
+    "liquidity": 29652,
+    "endDate": "2027-01-01",
+    "dayChange": "-5.00%",
+    "vol24h": 65580,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | GEOPOLITICS",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+    "ticker": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+    "question": "Strait of Hormuz traffic returns to normal by December 31?",
+    "eventTitle": "Strait of Hormuz traffic returns to normal by December 31?",
+    "prices": "Yes: 0.3% | No: 99.8%",
+    "volume": 19860507,
+    "liquidity": 358574,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 65458,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "POLITICS | ECONOMY | GEOPOLITICS",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "how-many-fed-rate-cuts-in-2026",
+    "ticker": "will-no-fed-rate-cuts-happen-in-2026",
+    "question": "0 (0 bps)",
+    "eventTitle": "How many Fed rate cuts in 2026?",
+    "prices": "Yes: 99.9% | No: 0.1%",
+    "volume": 10372487,
+    "liquidity": 184396,
+    "endDate": "2027-01-01",
+    "dayChange": "0.00%",
+    "vol24h": 36987,
+    "updatedAt": "2026-12-27T06:22:12.020213Z",
+    "category": "ECONOMY | FINANCE",
+    "strategy_tags": [
+      "TAIL_RISK",
+      "HIGH_CERTAINTY"
+    ]
+  },
+  {
+    "slug": "b300-average-rental-price-in-january-2027",
+    "ticker": "b300-average-rental-price-in-january-2027-above-9pt50",
+    "question": "Above $9.50",
+    "eventTitle": "B300 average rental price in January 2027?",
+    "prices": "Yes: 64.5% | No: 35.5%",
+    "volume": 180175,
+    "liquidity": 119669,
+    "endDate": "2027-02-01",
+    "dayChange": "-3.00%",
+    "vol24h": 36692,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  },
+  {
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "ticker": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+    "question": "March 31, 2027",
+    "eventTitle": "Jensen Huang out as NVIDIA CEO again by...?",
+    "prices": "Yes: 14.0% | No: 86.0%",
+    "volume": 1848736,
+    "liquidity": 234671,
+    "endDate": "2027-04-01",
+    "dayChange": "0.00%",
+    "vol24h": 9533,
+    "updatedAt": "2026-12-27T06:30:08.489627Z",
+    "category": "TECH | FINANCE",
+    "strategy_tags": [
+      "RAW_MARKET"
+    ]
+  }
+]
